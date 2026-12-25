@@ -29,3 +29,5 @@ jobs:
           path: public
       - uses: actions/deploy-pages@v4
         id: deployment
+
+# Retry deployment after Pages source configuration.
